@@ -1,0 +1,32 @@
+
+.parent{
+    display: flex;
+    height: 210px;
+    width: 70%;
+    background-color: red;
+    overflow-x: hidden;
+}
+img{
+    width: 200px;
+    height: 200px;
+}
+.slide{
+    display: flex;
+}
+.fa-less-than{
+    font-size: 30px;
+    color: yellow;
+    font-weight: 900px;
+    position: relative;
+    bottom: 130px;
+    
+}
+.fa-greater-than{
+    font-size: 30px;
+    color: yellow;
+    font-weight: 900px;
+    position: relative;
+    bottom: 130px;
+    left: 800px;
+
+}
